@@ -1,0 +1,8 @@
+*.egg-info/
+
+# Hidden directories, including virtual environments
+.*/
+
+# Exceptions
+!.github/
+!.vscode/
